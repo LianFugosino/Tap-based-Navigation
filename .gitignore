@@ -8,6 +8,14 @@ node_modules/
 dist/
 web-build/
 expo-env.d.ts
+node_modules
+.expo
+dist
+.env
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+.DS_Store
 
 # Native
 .kotlin/
